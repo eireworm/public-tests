@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE data [
+<!ENTITY a0 "XEE " >
+<!ENTITY a1 "&a0;&a0;&a0;&a0;&a0;&a0;&a0;&a0;&a0;&a0;">
+<!ENTITY a2 "&a1;&a1;&a1;&a1;&a1;&a1;&a1;&a1;&a1;&a1;">
+<!ENTITY a3 "&a2;&a2;&a2;&a2;&a2;&a2;&a2;&a2;&a2;&a2;">
+<!ENTITY a4 "&a3;&a3;&a3;&a3;&a3;&a3;&a3;&a3;&a3;&a3;">
+]>
+<source>
+<jobs_count>1</jobs_count>
+<generation_time>2026-09-01 13:46:52 +0000</generation_time>
+<jobs>
+<job>
+  <posting_id>7f14de86-2721-4e5c-8679-acde5d719db1</posting_id>
+  <tenant_id>82730891-5a2c-4503-999b-52b0eec3ab1c</tenant_id>
+  <tenant_name>SUC1002SFMG</tenant_name>
+  <opportunity_id>e8a8c749-98fb-4a04-8ca5-f7e780ba2df8</opportunity_id>
+  <created_at>2026-09-01</created_at>
+  <posted_at>09/01/2026</posted_at>
+  <req_number>SEC001</req_number>
+  <default_locale>en-US</default_locale>
+  <company_id>6c132b98-75a2-4f27-8edf-547040ca913f</company_id>
+  <is_featured>false</is_featured>
+  <url>https://cyberone.security/</url>
+  <url_reference></url_reference>
+  <job_type>Full Time</job_type>
+  <job_reference>e8a8c749-98fb-4a04-8ca5-f7e780ba2df8</job_reference>
+  <auto_feed_company_name>Torchy's Tacos</auto_feed_company_name>
+  <localized_name>Austin, TX</localized_name>
+  <streetaddress>Austin, TX, USA</streetaddress>
+  <clean_streetaddress>Austin, TX, USA</clean_streetaddress>
+  <full_address>Austin, TX, USA</full_address>
+  <sub_brand></sub_brand>
+  <name></name>
+  <city>Austin</city>
+  <state>Texas</state>
+  <country>United States</country>
+  <zip_code>78701</zip_code>
+  <location>Austin/TX/United States</location>
+  <title>&a3;</title>
+  <category>Information Security</category>
+<body>&lt;p&gt;&lt;strong&gt;Penetration Tester&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We are seeking a skilled Penetration Tester to identify, validate, and clearly communicate security risks across our applications, infrastructure, and cloud environments.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll be doing:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Plan and execute authorized penetration tests of web applications, APIs, networks, and cloud services.&lt;/li&gt;
+&lt;li&gt;Document findings with reproducible evidence, business impact, risk ratings, and practical remediation guidance.&lt;/li&gt;
+&lt;li&gt;Partner with engineering and IT teams to validate fixes and improve defensive controls.&lt;/li&gt;
+&lt;li&gt;Use manual testing techniques and approved security tools while following defined rules of engagement.&lt;/li&gt;
+&lt;li&gt;Contribute to threat modeling, security assessments, and continuous improvement of the security program.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll need:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Two or more years of professional penetration testing or offensive security experience.&lt;/li&gt;
+&lt;li&gt;Working knowledge of common web, API, network, identity, and cloud vulnerabilities.&lt;/li&gt;
+&lt;li&gt;Experience with tools such as Burp Suite, Nmap, Metasploit, and scripting languages such as Python or PowerShell.&lt;/li&gt;
+&lt;li&gt;Strong written and verbal communication skills and a commitment to ethical, authorized testing.&lt;/li&gt;
+&lt;li&gt;Relevant certifications such as OSCP, PNPT, GPEN, or equivalent experience are preferred.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Equal Opportunity Employer&lt;/p&gt;</body>
+  <email></email>
+  <company_name>Torchy's Tacos</company_name>
+  <company_doing_business_as></company_doing_business_as>
+  <company_auto_feed_company_name>Torchy's Tacos</company_auto_feed_company_name>
+  <company>Torchy's Tacos</company>
+  <salary></salary>
+</job>
+</jobs>
+</source>
